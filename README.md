@@ -1,5 +1,7 @@
 # SpotMicro ROS 2 Gazebo Simulation
 
+> Part of **[CHASKI](https://github.com/Proyecto-Cuadrupedo)**, an open-source quadruped developed by RAS Uniandes, SinfonIA and Robocol at Universidad de los Andes. Locomotion lives in [`spotmicro_locomotion_ros2`](https://github.com/Proyecto-Cuadrupedo/spotmicro_locomotion_ros2).
+
 This package contains a ROS 2 / Gazebo Sim setup for a SpotMicro quadruped model inspired by the original [`mike4192/spotMicro`](https://github.com/mike4192/spotMicro) project. The simulation structure and force-control pipeline were adapted using [`faoezg/QuadrupedA1Controller`](https://github.com/faoezg/QuadrupedA1Controller) as a reference.
 
 The current project provides:
